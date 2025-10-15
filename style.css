@@ -1,0 +1,54 @@
+.detalhe {
+    background-color: black;
+    color: white;
+    margin: auto;
+    padding: 0;
+}
+.autocuidado{
+    font-size:20px;
+}
+
+*{
+    margin:auto;
+}
+.container{
+    display:flex;
+}
+.titulo {
+    font-size: 60px;
+    
+}
+
+.coluna1 {
+    margin:30px 30px 90px 30px;
+    padding: 0;
+    font-size: 30px;
+}
+
+.coluna2 {
+    margin:30px 30px 90px 30px;
+    padding: 0;
+    font-size: 30px;
+
+}
+
+.coluna3 { 
+    margin:30px 30px 90px 30px;
+    padding: 0;
+    font-size: 30px;
+}
+.yoga{
+    width: 107%;
+
+}
+.moça{
+     width: 100%;
+
+}
+.planta{
+     width: 105%;
+
+}
+ul{
+    font-size: 20px;
+}
